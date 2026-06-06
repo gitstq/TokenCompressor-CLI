@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "tokencompressor"
+version = "1.0.0"
+description = "🚀 Lightweight Chinese Intelligent Token Compression Engine - 轻量级中文智能Token压缩引擎"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+keywords = ["token-compression", "llm", "chinese-nlp", "cost-optimization", "cli"]
+
+authors = [
+  {name = "TokenCompressor Team"},
+]
+
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Natural Language :: Chinese (Simplified)",
+  "Natural Language :: Chinese (Traditional)",
+  "Natural Language :: English",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.8",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Topic :: Utilities",
+]
+
+[project.urls]
+Homepage = "https://github.com/gitstq/TokenCompressor-CLI"
+Repository = "https://github.com/gitstq/TokenCompressor-CLI"
+Issues = "https://github.com/gitstq/TokenCompressor-CLI/issues"
+
+[project.scripts]
+tc = "tokencompressor.cli:main"
+tokencompressor = "tokencompressor.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["tokencompressor*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
